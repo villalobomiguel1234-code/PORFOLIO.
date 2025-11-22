@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    background: #111;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    padding: 20px;
+    font-size: 48px;
+    letter-spacing: 2px;
+}
+
+/* CONTENEDOR GENERAL */
+.contenedor {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 40px;
+    gap: 20px;
+}
+
+/* TARJETAS */
+.tarjeta {
+    width: 22%;
+    min-width: 260px; /* evita que se rompa en pantallas pequeñas */
+    background: #1a1a1a;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+    transform: scale(1.05);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.tarjeta h2 {
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+}
+
+.tarjeta button {
+    display: block;
+    margin: 20px auto 30px;
+    padding: 12px 30px;
+    font-size: 18px;
+    background: #007bff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+}
+
+.tarjeta button:hover {
+    background: #005fcc;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+/* Tablets */
+@media (max-width: 900px) {
+    .tarjeta {
+        width: 45%;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+    .tarjeta {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .contenedor {
+        padding: 20px;
+    }
+}
